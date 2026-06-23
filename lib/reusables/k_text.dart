@@ -3,14 +3,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../theme/app_colors.dart';
+
 class KText extends StatelessWidget {
   const KText({
-    super.key,  required this.inputText, this.size,  this.textColor,
+    super.key,  required this.inputText, this.size,  this.textColor, this.weight,
   });
 
   final String inputText;
   final double? size;
   final Color? textColor;
+  final FontWeight? weight;
 
   @override
   Widget build(BuildContext context) {
@@ -19,7 +21,7 @@ class KText extends StatelessWidget {
       style: TextStyle(
         fontSize: size ?? 14.spMin ,
         color: textColor ?? AppColors.kB5B5B5,
-        fontWeight: FontWeight.bold,
+        fontWeight: weight?? FontWeight.w400,
       ),
     );
   }
@@ -48,3 +50,12 @@ class LolTile extends StatelessWidget {
     );
   }
 }
+
+
+SizedBox h( double height) {
+  return SizedBox(height: height.h);
+}
+SizedBox w( double width) {
+  return SizedBox(width: width);
+}
+
