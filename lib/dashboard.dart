@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:new_mobile/components/home.dart';
+import 'package:new_mobile/components/sell.dart';
+
 class Dashboard extends StatefulWidget {
   const Dashboard({super.key});
 
@@ -10,10 +13,9 @@ class _DashboardState extends State<Dashboard> {
 
   int selectedIndex = 0;
 
-   List<Widget> pages = [
-    Container(color: Colors.red,),
-    Container(color: Colors.green,),
-    Container(color: Colors.blue,),
+   final List<Widget> pages = [
+     const Home(),
+     const Sell(),
   ];
 
    void onItemTapped(int index) {
@@ -30,9 +32,14 @@ class _DashboardState extends State<Dashboard> {
         currentIndex: selectedIndex,
         onTap: onItemTapped,
         items: const [
-          BottomNavigationBarItem(icon: Icon(Icons.home), label: "Home"),
-          BottomNavigationBarItem(icon: Icon(Icons.search), label: "Search"),
-          BottomNavigationBarItem(icon: Icon(Icons.person), label: "Profile"),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.home),
+            label: "Home",
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.sell),
+            label: "Sell",
+          ),
         ],
       ),
     );

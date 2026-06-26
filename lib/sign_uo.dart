@@ -6,6 +6,7 @@ import 'package:new_mobile/reusables/app_button.dart';
 import 'package:new_mobile/reusables/app_textfield.dart';
 import 'package:new_mobile/theme/app_colors.dart';
 import 'package:new_mobile/reusables/k_text.dart';
+import 'package:new_mobile/dashboard.dart';
 
 class SignUp extends StatefulWidget {
   const SignUp({super.key});
@@ -16,8 +17,11 @@ class SignUp extends StatefulWidget {
 
 class _SignUpState extends State<SignUp> {
 
-  final TextEditingController _usernameController = TextEditingController();
+  final TextEditingController _emailController = TextEditingController();
+  final TextEditingController _userName = TextEditingController();
   final TextEditingController _password = TextEditingController();
+  final TextEditingController _lastName = TextEditingController();
+  final TextEditingController _firstName = TextEditingController();
 
   @override
   Widget build(BuildContext context) {
@@ -33,11 +37,27 @@ class _SignUpState extends State<SignUp> {
               h(8),
               KText(inputText: 'Enter your details',textColor: Colors.grey,size: 14.spMin,),
               h(24),
-              AppTextField(controller: _usernameController, hintText: 'email',keyboardType: TextInputType.emailAddress,),
+              AppTextField(controller: _userName, hintText: 'Username',keyboardType: TextInputType.text,),
+              SizedBox(height: 20,),
+              AppTextField(controller: _emailController, hintText: 'email',keyboardType: TextInputType.emailAddress,),
+              SizedBox(height: 20,),
+              AppTextField(controller: _lastName, hintText: 'Last Name',keyboardType: TextInputType.text,),
+              SizedBox(height: 20,),
+              AppTextField(controller: _firstName, hintText: 'First Name',keyboardType: TextInputType.text,),
               SizedBox(height: 20,),
               AppTextField(controller: _password, hintText: 'Password',keyboardType: TextInputType.text,),
               h(20),
-              AppButton( title: "Sign Up",),
+              AppButton(
+                title: "Sign Up",
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const Dashboard(),
+                    ),
+                  );
+                },
+              ),
             ],
           ),
         ),
