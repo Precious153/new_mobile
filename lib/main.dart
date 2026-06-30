@@ -1,8 +1,8 @@
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:new_mobile/splash.dart';
-import 'package:new_mobile/splash_screen.dart';
+import 'package:new_mobile/login.dart';
+import 'package:new_mobile/loading_screen.dart';
 
 import 'firebase_options.dart';
 
@@ -24,6 +24,7 @@ class MyApp extends StatelessWidget {
       minTextAdapt: true,
       splitScreenMode: true,
       child: MaterialApp(
+        debugShowCheckedModeBanner: false,
         title: 'Flutter Demo',
         theme: ThemeData(
           colorScheme: .fromSeed(seedColor: Colors.deepPurple),

@@ -30,7 +30,7 @@ class AppButton extends StatelessWidget {
         height: height ?? 60.h,
         width: width ?? double.maxFinite,
         decoration: BoxDecoration(
-          color: AppColors.primary,
+          color: AppColors.textblack,
           borderRadius: BorderRadius.circular(12.r),
         ),
         child: child ??

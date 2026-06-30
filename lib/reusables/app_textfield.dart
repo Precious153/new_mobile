@@ -7,12 +7,13 @@ import '../theme/app_colors.dart';
 class AppTextField extends StatefulWidget {
   AppTextField({
     super.key,
-    required this.controller, required this.hintText, this.keyboardType,
+    required this.controller, required this.hintText, this.keyboardType,this.obscureText = false,
   });
 
   final TextEditingController controller;
   final String hintText;
   final TextInputType? keyboardType;
+  final bool obscureText;
 
   @override
   State<AppTextField> createState() => _AppTextFieldState();
@@ -62,7 +63,7 @@ class _AppTextFieldState extends State<AppTextField> {
           borderRadius: BorderRadius.circular(12.r),
         ),
         focusedBorder: OutlineInputBorder(
-          borderSide: BorderSide(color: AppColors.primary),
+          borderSide: BorderSide(color: AppColors.textblack),
           borderRadius: BorderRadius.circular(12.r),
         ),
       ),

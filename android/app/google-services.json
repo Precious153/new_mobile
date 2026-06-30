@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "902444060032",
+    "project_id": "new-mobile-7dbad",
+    "storage_bucket": "new-mobile-7dbad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902444060032:android:9ebd41e362ff32c899c565",
+        "android_client_info": {
+          "package_name": "com.example.new_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZCH11WKjniKw8BwxxHtb-dC-w28JeUcY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

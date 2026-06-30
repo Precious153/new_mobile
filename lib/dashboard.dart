@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:new_mobile/components/home.dart';
 import 'package:new_mobile/components/sell.dart';
+import 'package:new_mobile/theme/app_colors.dart';
+
+
 
 class Dashboard extends StatefulWidget {
   const Dashboard({super.key});
@@ -33,10 +36,12 @@ class _DashboardState extends State<Dashboard> {
         onTap: onItemTapped,
         items: const [
           BottomNavigationBarItem(
+            activeIcon: Icon(Icons.home, color: AppColors.textblack,),
             icon: Icon(Icons.home),
             label: "Home",
           ),
           BottomNavigationBarItem(
+            activeIcon: Icon(Icons.sell, color: AppColors.textblack,),
             icon: Icon(Icons.sell),
             label: "Sell",
           ),
